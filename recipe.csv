@@ -1,0 +1,7 @@
+Recipe,Ingredients,Diet,Skill,Time,Instructions
+Veg Fried Rice,"rice,carrot,beans,onion",Vegetarian,Beginner,20,"Cook rice and fry vegetables together."
+Paneer Butter Masala,"paneer,butter,tomato,onion",Vegetarian,Intermediate,30,"Cook paneer in tomato gravy."
+Chicken Curry,"chicken,onion,tomato,spices",Non-Vegetarian,Intermediate,40,"Cook chicken with masala."
+Cheese Sandwich,"bread,cheese,butter",Vegetarian,Beginner,10,"Toast bread with cheese."
+Pasta Alfredo,"pasta,cheese,milk,butter",Vegetarian,Intermediate,25,"Cook pasta and mix sauce."
+Omelette,"egg,onion,pepper",Non-Vegetarian,Beginner,10,"Beat eggs and cook on pan."
